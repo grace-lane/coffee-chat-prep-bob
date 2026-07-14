@@ -1,0 +1,20 @@
+# Personal environment
+.venv/
+__pycache__/
+*.pyc
+
+# Generated artifacts and output files
+.bob/artifacts/
+*.html
+*.pdf
+*.pptx
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Keep these tracked
+!.bob/custom_modes.yaml
+!.bob/skills/
+!.bob/mcp.json
+!.bob/README.md
